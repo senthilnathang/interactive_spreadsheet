@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+dist-electron/
+dist-installer/
+build/
+out/
+**/dist/
+**/dist-electron/
+**/dist-installer/
+
+# Generated artifacts
+output/
+test-results/
+playwright-report/
+.playwright-cli/
+**/output/
+**/test-results/
+**/.playwright-cli/
+
+# TypeScript incremental build info & compiled output next to sources
+*.tsbuildinfo
+diat-electron/electron/*.js
+diat-electron/electron/*.d.ts
+diat-electron/vite.config.js
+diat-electron/vite.config.d.ts
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Claude local config
+.claude/
+
+# Electron builder cache
+.cache/

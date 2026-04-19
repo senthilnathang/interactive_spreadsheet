@@ -1,0 +1,501 @@
+ID,FirstName,LastName,Age,Salary,Experience,Department,City,Status,PerformanceScore,SatisfactionScore,DaysWorked,StartDate,BirthDate,Email,Phone,ProjectsCompleted,Absences,Bonus
+1,Emily,Jones,55,116059,51,Marketing,Houston,Inactive,4.7,4.75,31,2018-03-30,1971-03-30,user1@company.com,+1-555-8150,11,9,3189
+2,Sarah,Martinez,58,108364,4,HR,Houston,Active,4.19,5.57,364,2024-03-30,1968-03-30,user2@company.com,+1-555-7479,12,6,3148
+3,Emily,Miller,48,80063,45,HR,Philadelphia,Active,4.08,4.6,272,2018-03-30,1978-03-30,user3@company.com,+1-555-1937,16,5,8657
+4,David,Smith,57,103856,7,Marketing,San Antonio,On Leave,3.77,3.41,170,2022-03-30,1969-03-30,user4@company.com,+1-555-7067,17,6,8971
+5,David,Rodriguez,34,45851,21,HR,New York,On Leave,1.26,5.39,83,2023-03-30,1992-03-30,user5@company.com,+1-555-5237,7,4,8010
+6,Mike,Smith,52,110197,24,Marketing,New York,Active,5.7,2.11,287,2025-03-30,1974-03-30,user6@company.com,+1-555-5462,13,7,8429
+7,Jane,Garcia,44,111624,30,Operations,Chicago,Inactive,3.15,2.29,343,2018-03-30,1982-03-30,user7@company.com,+1-555-9228,15,5,9692
+8,Anna,Williams,59,49477,54,Sales,Los Angeles,Inactive,5.87,3.71,338,2017-03-30,1967-03-30,user8@company.com,+1-555-4770,10,8,2907
+9,Anna,Martinez,51,40008,38,Finance,Houston,Active,5.86,4.16,104,2023-03-30,1975-03-30,user9@company.com,+1-555-4015,0,3,7955
+10,Mike,Garcia,61,77064,60,Marketing,San Antonio,Active,3.77,4.88,314,2017-03-30,1965-03-30,user10@company.com,+1-555-9122,16,2,7785
+11,Lisa,Davis,57,48954,22,HR,Los Angeles,Active,3.8,3.6,287,2017-03-30,1969-03-30,user11@company.com,+1-555-7923,16,3,517
+12,Mike,Brown,32,45973,12,Sales,Philadelphia,Active,2.9,3.37,313,2024-03-30,1994-03-30,user12@company.com,+1-555-2399,14,6,7959
+13,John,Garcia,44,78500,1,Operations,Philadelphia,On Leave,1.33,2.43,125,2026-03-30,1982-03-30,user13@company.com,+1-555-8211,7,6,7103
+14,Mike,Brown,30,88093,22,HR,Houston,Active,3.6,4.39,102,2019-03-30,1996-03-30,user14@company.com,+1-555-6567,14,9,5140
+15,Tom,Smith,39,74181,5,Operations,Houston,Active,5.16,3.49,297,2022-03-30,1987-03-30,user15@company.com,+1-555-2709,19,4,224
+16,John,Williams,44,62544,2,Sales,Houston,Active,4.76,2.62,219,2023-03-30,1982-03-30,user16@company.com,+1-555-9655,14,4,5695
+17,Anna,Brown,27,90454,4,Marketing,Chicago,Active,5.46,4.13,272,2018-03-30,1999-03-30,user17@company.com,+1-555-7324,14,1,8130
+18,Lisa,Jones,42,77407,39,Operations,Chicago,Active,2.09,1.93,85,2020-03-30,1984-03-30,user18@company.com,+1-555-9438,12,3,8831
+19,Mike,Williams,43,79509,35,Marketing,San Antonio,Inactive,3.3,4,113,2026-03-30,1983-03-30,user19@company.com,+1-555-4137,3,6,4891
+20,David,Smith,22,51519,18,Marketing,Chicago,On Leave,1.01,3.22,195,2019-03-30,2004-03-30,user20@company.com,+1-555-8679,13,9,7342
+21,Lisa,Jones,34,103527,32,Engineering,San Antonio,Active,1.24,3.43,136,2025-03-30,1992-03-30,user21@company.com,+1-555-1153,19,8,5030
+22,Lisa,Brown,39,72905,2,Operations,San Diego,Active,5.69,3.35,152,2023-03-30,1987-03-30,user22@company.com,+1-555-7312,5,7,1208
+23,Anna,Rodriguez,42,77180,41,Finance,Los Angeles,Active,4.96,4.86,61,2020-03-30,1984-03-30,user23@company.com,+1-555-7172,9,6,8127
+24,Tom,Martinez,27,98987,5,Finance,Phoenix,Active,1.5,3.9,35,2026-03-30,1999-03-30,user24@company.com,+1-555-0938,18,1,5262
+25,John,Jones,26,53819,18,Operations,Chicago,Active,3.56,2.87,23,2022-03-30,2000-03-30,user25@company.com,+1-555-2037,7,6,2746
+26,John,Davis,51,81717,15,Engineering,Houston,Active,4.97,2.55,138,2019-03-30,1975-03-30,user26@company.com,+1-555-5854,9,1,2105
+27,Mike,Miller,22,64892,1,Operations,Houston,On Leave,2.23,3.91,294,2022-03-30,2004-03-30,user27@company.com,+1-555-4819,4,5,2988
+28,Tom,Williams,52,53743,47,Marketing,Los Angeles,On Leave,2.83,1.1,74,2026-03-30,1974-03-30,user28@company.com,+1-555-8033,10,2,6605
+29,Mike,Johnson,37,64694,10,HR,New York,Inactive,5.17,1.12,289,2021-03-30,1989-03-30,user29@company.com,+1-555-9311,1,8,9849
+30,Lisa,Johnson,59,43293,30,Finance,San Antonio,Active,3.15,4.59,285,2018-03-30,1967-03-30,user30@company.com,+1-555-2107,14,2,4149
+31,Anna,Johnson,26,56663,9,HR,Houston,On Leave,1.84,4.73,205,2024-03-30,2000-03-30,user31@company.com,+1-555-8092,7,5,3310
+32,Mike,Smith,55,43316,40,Finance,Philadelphia,Inactive,4.58,1.35,15,2021-03-30,1971-03-30,user32@company.com,+1-555-2029,1,4,4081
+33,Chris,Johnson,29,82885,21,Sales,San Antonio,Inactive,1.28,5.97,308,2019-03-30,1997-03-30,user33@company.com,+1-555-7653,16,2,6050
+34,Chris,Williams,25,62356,2,Operations,Los Angeles,Active,4.91,3.85,15,2026-03-30,2001-03-30,user34@company.com,+1-555-1316,14,5,2714
+35,Jane,Davis,24,81795,17,Engineering,Chicago,On Leave,2.7,3.12,294,2023-03-30,2002-03-30,user35@company.com,+1-555-0005,15,5,4136
+36,Emily,Smith,56,44058,36,Sales,Philadelphia,Active,3.89,4.41,244,2021-03-30,1970-03-30,user36@company.com,+1-555-5173,7,7,2287
+37,Tom,Miller,61,62615,10,Sales,San Antonio,On Leave,1.1,5.6,229,2021-03-30,1965-03-30,user37@company.com,+1-555-2304,19,5,2822
+38,Emily,Garcia,35,81863,20,Operations,San Antonio,Active,4.12,5.57,142,2020-03-30,1991-03-30,user38@company.com,+1-555-1832,11,2,4677
+39,Anna,Johnson,32,65330,0,Marketing,Phoenix,Active,3.16,1.41,318,2025-03-30,1994-03-30,user39@company.com,+1-555-4949,19,2,9037
+40,Sarah,Garcia,44,95319,5,Sales,Philadelphia,Active,1.82,4.24,89,2019-03-30,1982-03-30,user40@company.com,+1-555-5972,8,7,9297
+41,Tom,Garcia,33,74213,6,Sales,San Diego,Inactive,3.94,4.92,151,2021-03-30,1993-03-30,user41@company.com,+1-555-5441,4,8,3194
+42,Mike,Jones,48,104530,21,Engineering,Phoenix,Inactive,1.31,1.7,294,2021-03-30,1978-03-30,user42@company.com,+1-555-0926,3,4,9918
+43,David,Brown,43,76084,35,Marketing,Phoenix,On Leave,1.78,2.26,84,2021-03-30,1983-03-30,user43@company.com,+1-555-1427,14,4,7814
+44,Lisa,Smith,32,56656,23,Finance,New York,Active,3.38,4.18,265,2019-03-30,1994-03-30,user44@company.com,+1-555-6264,19,9,4072
+45,Jane,Miller,59,44034,5,Sales,Philadelphia,On Leave,2.05,1.74,66,2020-03-30,1967-03-30,user45@company.com,+1-555-8511,10,2,2687
+46,Jane,Rodriguez,24,45738,9,Finance,Philadelphia,Inactive,2.66,4.76,232,2017-03-30,2002-03-30,user46@company.com,+1-555-7367,8,5,2790
+47,Jane,Smith,32,85839,26,Sales,Los Angeles,Active,4.19,5.45,47,2022-03-30,1994-03-30,user47@company.com,+1-555-5036,18,3,762
+48,Sarah,Brown,34,69129,0,Sales,Philadelphia,Active,1.51,1.66,326,2020-03-30,1992-03-30,user48@company.com,+1-555-9847,2,4,1446
+49,Emily,Garcia,24,111772,14,Finance,New York,Active,2.93,1.3,53,2025-03-30,2002-03-30,user49@company.com,+1-555-5484,6,2,6894
+50,David,Garcia,38,100618,30,HR,New York,Inactive,4.03,4.52,122,2018-03-30,1988-03-30,user50@company.com,+1-555-2416,11,0,4225
+51,John,Davis,31,79098,1,HR,Phoenix,Active,5.61,1.41,327,2025-03-30,1995-03-30,user51@company.com,+1-555-2020,4,6,6666
+52,Jane,Davis,31,55295,4,Engineering,Los Angeles,Inactive,5.16,2.26,23,2020-03-30,1995-03-30,user52@company.com,+1-555-5209,8,7,8170
+53,Anna,Johnson,54,58713,41,Engineering,New York,Active,3.33,4.71,154,2018-03-30,1972-03-30,user53@company.com,+1-555-8647,19,0,2773
+54,Jane,Davis,59,64344,5,Operations,Phoenix,On Leave,5.87,2.49,164,2023-03-30,1967-03-30,user54@company.com,+1-555-8324,4,6,6502
+55,Emily,Johnson,39,88296,8,Marketing,Phoenix,On Leave,5.51,4.06,106,2026-03-30,1987-03-30,user55@company.com,+1-555-8860,0,7,644
+56,Tom,Davis,51,66250,32,Marketing,Houston,On Leave,1.98,4.34,251,2023-03-30,1975-03-30,user56@company.com,+1-555-1950,14,4,5864
+57,Lisa,Davis,37,75523,18,Finance,Chicago,Active,5.21,2.54,288,2025-03-30,1989-03-30,user57@company.com,+1-555-9521,16,8,8707
+58,Sarah,Garcia,34,80597,1,Operations,San Antonio,On Leave,2.1,4.96,250,2023-03-30,1992-03-30,user58@company.com,+1-555-4007,13,1,7461
+59,Chris,Garcia,23,45795,15,Marketing,New York,Active,5.75,5.33,138,2022-03-30,2003-03-30,user59@company.com,+1-555-9378,0,7,2424
+60,David,Johnson,61,109527,20,Sales,Phoenix,Active,1.19,4.86,281,2018-03-30,1965-03-30,user60@company.com,+1-555-0423,10,9,4387
+61,John,Williams,38,81071,24,Marketing,Chicago,Active,4.21,1.6,294,2024-03-30,1988-03-30,user61@company.com,+1-555-0042,7,4,6259
+62,David,Martinez,44,65535,39,Marketing,Chicago,Inactive,3.53,2.29,227,2018-03-30,1982-03-30,user62@company.com,+1-555-8035,13,0,6412
+63,Emily,Smith,50,84379,18,Marketing,San Diego,Active,4.21,5.57,287,2025-03-30,1976-03-30,user63@company.com,+1-555-3634,13,9,11
+64,Anna,Johnson,29,80867,15,Marketing,San Diego,Active,4.81,5.6,283,2025-03-30,1997-03-30,user64@company.com,+1-555-3812,14,6,4155
+65,Anna,Johnson,37,112712,34,Engineering,Chicago,On Leave,1.22,1.37,147,2026-03-30,1989-03-30,user65@company.com,+1-555-1848,16,7,4061
+66,Lisa,Smith,39,76778,11,Operations,Los Angeles,Active,4.34,1.02,58,2025-03-30,1987-03-30,user66@company.com,+1-555-8667,1,2,8938
+67,Lisa,Garcia,29,42143,0,Sales,San Antonio,On Leave,5.07,4.04,131,2022-03-30,1997-03-30,user67@company.com,+1-555-8156,8,3,7344
+68,Anna,Smith,29,119902,6,Marketing,San Diego,Active,2.89,5.19,260,2022-03-30,1997-03-30,user68@company.com,+1-555-3723,10,7,7637
+69,Tom,Miller,38,117000,18,Sales,Houston,Active,5.21,2.08,128,2018-03-30,1988-03-30,user69@company.com,+1-555-7328,9,0,9921
+70,David,Smith,33,100104,1,Marketing,Philadelphia,Inactive,5.08,1.66,169,2020-03-30,1993-03-30,user70@company.com,+1-555-0551,14,0,6170
+71,Sarah,Brown,29,65032,21,HR,Chicago,Active,3.02,2.82,77,2017-03-30,1997-03-30,user71@company.com,+1-555-5024,11,2,9221
+72,Jane,Johnson,48,89317,8,Operations,San Diego,Active,4.57,4.17,308,2025-03-30,1978-03-30,user72@company.com,+1-555-5623,7,1,3107
+73,Anna,Brown,31,98694,10,Operations,Houston,Active,2.86,4.75,36,2018-03-30,1995-03-30,user73@company.com,+1-555-5844,18,7,5141
+74,David,Martinez,30,60712,26,Sales,San Diego,On Leave,2.04,3.67,198,2024-03-30,1996-03-30,user74@company.com,+1-555-9592,19,0,672
+75,Sarah,Miller,37,67085,32,Sales,Los Angeles,Active,5.32,1.03,168,2017-03-30,1989-03-30,user75@company.com,+1-555-9325,1,9,6998
+76,Sarah,Johnson,26,84953,9,Engineering,Phoenix,Active,1.39,4.07,147,2022-03-30,2000-03-30,user76@company.com,+1-555-7110,3,8,1449
+77,Mike,Williams,54,55968,48,Finance,Phoenix,Inactive,3.15,4.11,254,2017-03-30,1972-03-30,user77@company.com,+1-555-4144,3,2,4047
+78,Sarah,Martinez,50,51467,41,Sales,Philadelphia,Active,2.6,4.17,278,2021-03-30,1976-03-30,user78@company.com,+1-555-0344,11,9,6494
+79,Jane,Johnson,25,114668,22,Operations,Houston,On Leave,1.44,3.12,45,2019-03-30,2001-03-30,user79@company.com,+1-555-2230,13,2,6414
+80,Mike,Smith,60,94261,54,Engineering,San Diego,Inactive,5.78,2.35,83,2017-03-30,1966-03-30,user80@company.com,+1-555-6471,4,9,7148
+81,John,Jones,58,111084,14,HR,San Diego,Active,3.52,1.36,65,2020-03-30,1968-03-30,user81@company.com,+1-555-0571,7,4,1922
+82,Anna,Rodriguez,25,101384,10,Sales,Los Angeles,Active,3.36,5.07,279,2021-03-30,2001-03-30,user82@company.com,+1-555-6845,11,9,3270
+83,David,Jones,26,114258,19,Marketing,New York,Active,6,3.61,224,2019-03-30,2000-03-30,user83@company.com,+1-555-9541,2,1,2944
+84,John,Brown,22,42597,15,Sales,San Antonio,Active,4.04,2.01,96,2021-03-30,2004-03-30,user84@company.com,+1-555-1189,13,5,8921
+85,Sarah,Martinez,49,41425,22,Marketing,San Diego,Active,2.32,5.9,150,2026-03-30,1977-03-30,user85@company.com,+1-555-8695,8,9,8670
+86,Lisa,Jones,28,100483,23,Marketing,Phoenix,On Leave,4.91,2.27,335,2022-03-30,1998-03-30,user86@company.com,+1-555-9881,15,3,7735
+87,Jane,Johnson,47,69954,27,Finance,New York,Active,1.51,4.34,117,2020-03-30,1979-03-30,user87@company.com,+1-555-2174,9,6,1155
+88,Sarah,Martinez,37,71208,21,Engineering,Philadelphia,Active,3.4,4.31,294,2023-03-30,1989-03-30,user88@company.com,+1-555-0137,16,9,824
+89,David,Davis,34,116231,20,Operations,San Antonio,Inactive,2.46,3.91,288,2026-03-30,1992-03-30,user89@company.com,+1-555-2909,3,0,5742
+90,David,Martinez,48,40629,4,Marketing,Philadelphia,Inactive,2.71,2.65,197,2017-03-30,1978-03-30,user90@company.com,+1-555-9692,3,4,3415
+91,Sarah,Rodriguez,33,41668,27,Operations,Houston,On Leave,2.67,4.69,164,2018-03-30,1993-03-30,user91@company.com,+1-555-6368,10,3,1270
+92,Chris,Miller,50,100937,32,Finance,Los Angeles,Active,3.53,3.65,153,2017-03-30,1976-03-30,user92@company.com,+1-555-0926,4,7,2866
+93,David,Jones,37,104282,2,HR,New York,Active,3.58,2.63,344,2018-03-30,1989-03-30,user93@company.com,+1-555-8317,3,4,3192
+94,Chris,Rodriguez,41,51612,25,Sales,New York,Active,3.88,4.81,54,2019-03-30,1985-03-30,user94@company.com,+1-555-4967,7,5,9877
+95,Mike,Garcia,39,41133,37,Sales,Los Angeles,Active,5.85,4.26,193,2019-03-30,1987-03-30,user95@company.com,+1-555-4804,11,2,9091
+96,Sarah,Martinez,29,49813,5,HR,New York,Inactive,3.32,4.02,163,2025-03-30,1997-03-30,user96@company.com,+1-555-0524,3,4,4076
+97,Chris,Johnson,24,99032,1,Engineering,San Diego,On Leave,4.66,4.43,196,2018-03-30,2002-03-30,user97@company.com,+1-555-8695,5,3,4409
+98,David,Miller,43,100745,30,Engineering,Los Angeles,Active,4.12,5.73,321,2025-03-30,1983-03-30,user98@company.com,+1-555-2258,8,8,6743
+99,Anna,Miller,22,44786,0,Sales,New York,Inactive,4.26,5.27,264,2019-03-30,2004-03-30,user99@company.com,+1-555-2631,17,5,1998
+100,Anna,Smith,48,91283,40,Marketing,Los Angeles,Active,2.44,5.95,197,2020-03-30,1978-03-30,user100@company.com,+1-555-6440,3,3,2755
+101,Emily,Miller,39,86393,22,Marketing,Chicago,Inactive,4.71,4.3,242,2021-03-30,1987-03-30,user101@company.com,+1-555-1375,5,8,3343
+102,Jane,Miller,37,99475,21,Engineering,Philadelphia,Inactive,5.26,2.63,86,2020-03-30,1989-03-30,user102@company.com,+1-555-9169,2,8,4420
+103,Sarah,Johnson,52,73624,4,Engineering,Chicago,On Leave,1.76,1.37,249,2023-03-30,1974-03-30,user103@company.com,+1-555-5297,10,6,4776
+104,Anna,Williams,28,81730,17,Engineering,New York,Active,3.07,1.29,97,2018-03-30,1998-03-30,user104@company.com,+1-555-1603,6,3,8605
+105,Sarah,Garcia,35,98092,26,Sales,Philadelphia,Active,3.29,5.76,301,2022-03-30,1991-03-30,user105@company.com,+1-555-6087,12,1,5345
+106,Jane,Miller,43,112545,15,Sales,Philadelphia,On Leave,3.97,5.29,159,2022-03-30,1983-03-30,user106@company.com,+1-555-9731,12,2,7629
+107,John,Brown,59,82858,24,Engineering,San Diego,On Leave,3.18,2.65,333,2024-03-30,1967-03-30,user107@company.com,+1-555-4736,5,4,3674
+108,John,Brown,38,81879,10,Sales,Phoenix,Active,2.17,1.38,265,2026-03-30,1988-03-30,user108@company.com,+1-555-4367,3,5,1687
+109,Mike,Martinez,40,72428,1,Finance,San Antonio,Active,3.13,2.03,119,2021-03-30,1986-03-30,user109@company.com,+1-555-9023,9,4,9516
+110,Mike,Jones,38,65866,16,Engineering,Philadelphia,Active,5.39,3.34,76,2021-03-30,1988-03-30,user110@company.com,+1-555-6998,5,8,4535
+111,Chris,Davis,30,68491,17,HR,Los Angeles,Active,4.29,2.57,123,2021-03-30,1996-03-30,user111@company.com,+1-555-0243,14,2,8052
+112,Lisa,Rodriguez,44,104648,18,Engineering,Philadelphia,On Leave,5.69,3.04,230,2024-03-30,1982-03-30,user112@company.com,+1-555-9202,9,5,3837
+113,Tom,Williams,59,101151,35,Sales,Philadelphia,Active,5.23,3.73,362,2022-03-30,1967-03-30,user113@company.com,+1-555-1261,2,0,8292
+114,Anna,Brown,25,101166,4,Engineering,Los Angeles,On Leave,2.42,5.98,205,2017-03-30,2001-03-30,user114@company.com,+1-555-3818,13,7,5053
+115,Emily,Rodriguez,36,43947,17,Engineering,Phoenix,On Leave,4.26,1.24,310,2022-03-30,1990-03-30,user115@company.com,+1-555-8455,10,6,5508
+116,David,Johnson,28,73054,23,Finance,San Diego,On Leave,2.6,4.49,222,2026-03-30,1998-03-30,user116@company.com,+1-555-7788,19,2,5810
+117,Anna,Williams,40,85814,39,HR,San Diego,Active,3.6,1.9,38,2017-03-30,1986-03-30,user117@company.com,+1-555-3987,10,4,1040
+118,Mike,Garcia,32,92558,18,Finance,Los Angeles,Inactive,5.47,4.93,307,2019-03-30,1994-03-30,user118@company.com,+1-555-7412,9,5,7772
+119,Emily,Martinez,59,106063,12,Engineering,San Diego,Inactive,3.16,2.33,297,2018-03-30,1967-03-30,user119@company.com,+1-555-0196,14,3,1994
+120,Emily,Brown,37,115142,28,Operations,New York,Inactive,3.73,3.94,364,2018-03-30,1989-03-30,user120@company.com,+1-555-8203,6,8,3410
+121,Mike,Garcia,40,81751,22,Finance,Phoenix,Active,4.38,5.44,272,2021-03-30,1986-03-30,user121@company.com,+1-555-5453,10,7,9172
+122,Mike,Rodriguez,51,43042,3,Engineering,Houston,Inactive,3.33,4.39,112,2021-03-30,1975-03-30,user122@company.com,+1-555-3748,15,3,6234
+123,John,Rodriguez,53,58363,15,HR,Los Angeles,Active,5.9,5.42,12,2024-03-30,1973-03-30,user123@company.com,+1-555-4222,4,6,7425
+124,Lisa,Garcia,36,84682,16,HR,San Antonio,Active,1.11,2.55,333,2025-03-30,1990-03-30,user124@company.com,+1-555-2891,11,4,3895
+125,Chris,Miller,35,92213,10,Engineering,Los Angeles,Active,1.92,2.86,338,2020-03-30,1991-03-30,user125@company.com,+1-555-7659,7,6,2106
+126,Chris,Williams,57,80749,54,Operations,Philadelphia,Active,2.81,2.32,284,2022-03-30,1969-03-30,user126@company.com,+1-555-3963,6,6,1752
+127,Sarah,Davis,27,53709,21,Engineering,Houston,Active,4.17,2.05,246,2020-03-30,1999-03-30,user127@company.com,+1-555-1450,0,6,7782
+128,John,Davis,47,96858,22,Operations,San Diego,On Leave,2.21,1.39,221,2023-03-30,1979-03-30,user128@company.com,+1-555-6593,13,3,237
+129,Tom,Jones,37,98144,34,Finance,San Antonio,Inactive,3.67,5.73,361,2018-03-30,1989-03-30,user129@company.com,+1-555-5111,2,4,6317
+130,John,Rodriguez,57,110055,3,HR,Chicago,Active,4.16,3.33,223,2018-03-30,1969-03-30,user130@company.com,+1-555-6498,6,7,4030
+131,Anna,Martinez,56,59823,41,Operations,Phoenix,Active,3.63,5.9,128,2023-03-30,1970-03-30,user131@company.com,+1-555-4072,7,6,7928
+132,Tom,Smith,43,115512,0,Finance,San Diego,On Leave,1.59,3.07,100,2025-03-30,1983-03-30,user132@company.com,+1-555-3224,7,0,2403
+133,John,Smith,51,61504,14,Marketing,San Diego,Inactive,4.84,3.85,106,2017-03-30,1975-03-30,user133@company.com,+1-555-1076,18,5,9503
+134,John,Garcia,36,69514,18,Finance,San Diego,Active,2.51,1.67,256,2026-03-30,1990-03-30,user134@company.com,+1-555-0896,14,3,9905
+135,Lisa,Jones,24,96419,4,Sales,Philadelphia,On Leave,4.92,3.1,215,2022-03-30,2002-03-30,user135@company.com,+1-555-4453,13,1,38
+136,Anna,Johnson,46,73173,31,Marketing,New York,Inactive,2.85,1.7,279,2025-03-30,1980-03-30,user136@company.com,+1-555-3492,17,9,8637
+137,Lisa,Martinez,27,60943,1,Marketing,Phoenix,Inactive,4.57,3.5,281,2022-03-30,1999-03-30,user137@company.com,+1-555-9543,5,3,4272
+138,Emily,Garcia,43,77152,15,Operations,Los Angeles,Active,2.26,1.72,175,2019-03-30,1983-03-30,user138@company.com,+1-555-5215,13,6,8037
+139,Emily,Williams,48,54417,6,Finance,San Diego,On Leave,3.36,2.56,119,2023-03-30,1978-03-30,user139@company.com,+1-555-1542,1,1,5052
+140,Emily,Martinez,46,112631,35,Marketing,New York,Active,3.4,4.83,234,2020-03-30,1980-03-30,user140@company.com,+1-555-2486,3,7,9852
+141,Sarah,Williams,56,119393,10,Sales,New York,Active,3.34,1.36,168,2026-03-30,1970-03-30,user141@company.com,+1-555-1537,8,8,3277
+142,John,Jones,44,93093,13,Marketing,San Antonio,On Leave,4.53,3.63,276,2022-03-30,1982-03-30,user142@company.com,+1-555-8485,0,3,4465
+143,Emily,Miller,24,92954,5,Marketing,San Diego,Active,3.6,4.84,353,2022-03-30,2002-03-30,user143@company.com,+1-555-9270,4,4,1664
+144,Emily,Miller,43,98488,3,Operations,Chicago,Active,2.62,4.43,92,2019-03-30,1983-03-30,user144@company.com,+1-555-8925,0,0,6939
+145,Lisa,Smith,45,118902,21,Sales,San Antonio,Active,4.25,5.32,352,2020-03-30,1981-03-30,user145@company.com,+1-555-1837,14,0,8475
+146,John,Brown,60,63829,17,Operations,Phoenix,Inactive,3.55,4.5,55,2019-03-30,1966-03-30,user146@company.com,+1-555-1069,10,5,5000
+147,Chris,Rodriguez,36,46316,15,Engineering,Los Angeles,Active,5.23,3.28,100,2024-03-30,1990-03-30,user147@company.com,+1-555-4451,8,5,2298
+148,Chris,Williams,60,40464,52,Finance,Phoenix,Active,2.09,3.38,72,2023-03-30,1966-03-30,user148@company.com,+1-555-8696,7,9,4337
+149,Tom,Rodriguez,37,113421,22,Sales,San Diego,On Leave,5.87,3.61,309,2026-03-30,1989-03-30,user149@company.com,+1-555-0026,10,6,1768
+150,John,Miller,57,43088,51,Marketing,Philadelphia,Active,5.79,1.16,178,2021-03-30,1969-03-30,user150@company.com,+1-555-0229,11,7,9068
+151,John,Williams,35,88796,6,Operations,San Diego,Active,4.13,1.06,87,2019-03-30,1991-03-30,user151@company.com,+1-555-3228,2,2,4678
+152,Sarah,Rodriguez,45,106450,33,Engineering,San Antonio,Active,4.17,5.73,139,2025-03-30,1981-03-30,user152@company.com,+1-555-7800,8,7,1835
+153,David,Jones,24,55805,5,Marketing,Houston,Active,4.99,2,75,2018-03-30,2002-03-30,user153@company.com,+1-555-6102,2,7,3515
+154,Sarah,Williams,57,71678,3,Marketing,Philadelphia,Inactive,1.48,4.81,64,2017-03-30,1969-03-30,user154@company.com,+1-555-9913,7,2,1732
+155,John,Jones,28,53262,17,Marketing,Los Angeles,On Leave,2.99,5.47,323,2026-03-30,1998-03-30,user155@company.com,+1-555-1206,1,0,7149
+156,Jane,Brown,29,80388,3,Marketing,Chicago,Active,2.28,5.35,3,2026-03-30,1997-03-30,user156@company.com,+1-555-1584,9,5,3933
+157,Chris,Davis,32,80393,20,HR,San Diego,Active,1.39,3.68,31,2023-03-30,1994-03-30,user157@company.com,+1-555-3950,15,3,4614
+158,Anna,Martinez,33,63813,6,Operations,Chicago,Active,1.41,1.29,148,2019-03-30,1993-03-30,user158@company.com,+1-555-7651,0,2,525
+159,John,Smith,33,70287,19,Finance,Los Angeles,Active,5.23,2.76,277,2021-03-30,1993-03-30,user159@company.com,+1-555-1634,3,9,941
+160,Anna,Williams,23,46588,4,Engineering,Chicago,Active,4.76,5.72,60,2020-03-30,2003-03-30,user160@company.com,+1-555-4065,18,2,5774
+161,David,Smith,56,65998,46,Engineering,Houston,Active,2.44,5.65,302,2018-03-30,1970-03-30,user161@company.com,+1-555-5306,6,6,2727
+162,David,Garcia,58,97561,22,HR,San Diego,Active,4.89,2.79,270,2021-03-30,1968-03-30,user162@company.com,+1-555-5882,13,1,3518
+163,Chris,Brown,61,116483,23,Marketing,Chicago,Active,5.27,5.8,282,2018-03-30,1965-03-30,user163@company.com,+1-555-6681,15,6,3446
+164,John,Smith,26,79544,2,HR,Philadelphia,Active,4.1,5.85,264,2017-03-30,2000-03-30,user164@company.com,+1-555-6914,4,4,7891
+165,John,Jones,61,117593,42,HR,San Diego,Active,3.58,2.48,207,2024-03-30,1965-03-30,user165@company.com,+1-555-2521,17,0,1192
+166,Lisa,Brown,44,60123,30,Finance,San Diego,Inactive,5.42,1.53,30,2026-03-30,1982-03-30,user166@company.com,+1-555-4485,13,2,3464
+167,Sarah,Rodriguez,32,72383,1,Finance,Chicago,Inactive,3.31,5.61,44,2020-03-30,1994-03-30,user167@company.com,+1-555-8099,13,5,6306
+168,Chris,Brown,34,70966,29,Finance,San Diego,Active,3.42,4.6,331,2018-03-30,1992-03-30,user168@company.com,+1-555-8370,14,1,8823
+169,John,Smith,37,112572,21,Finance,Phoenix,Active,1.03,5.69,130,2018-03-30,1989-03-30,user169@company.com,+1-555-2520,14,3,3920
+170,Emily,Martinez,56,107807,50,Sales,Chicago,Active,1.5,3.02,327,2025-03-30,1970-03-30,user170@company.com,+1-555-3558,15,2,506
+171,Lisa,Davis,40,69157,19,Sales,Chicago,Active,5.46,1,170,2020-03-30,1986-03-30,user171@company.com,+1-555-3935,16,8,4691
+172,David,Jones,32,43981,26,Finance,Los Angeles,Inactive,2.04,4.35,29,2025-03-30,1994-03-30,user172@company.com,+1-555-6174,2,2,6261
+173,Chris,Davis,26,71103,18,Sales,Houston,Active,2.8,2.46,146,2022-03-30,2000-03-30,user173@company.com,+1-555-9735,2,5,5196
+174,Lisa,Rodriguez,41,92712,8,Sales,Los Angeles,Inactive,3.16,4.46,134,2017-03-30,1985-03-30,user174@company.com,+1-555-2497,17,3,5736
+175,Jane,Johnson,53,104021,52,Engineering,New York,Active,4,5.44,143,2020-03-30,1973-03-30,user175@company.com,+1-555-5131,9,5,8310
+176,Chris,Martinez,39,110597,28,Finance,Los Angeles,On Leave,2.73,4.35,210,2026-03-30,1987-03-30,user176@company.com,+1-555-7505,6,8,7805
+177,David,Rodriguez,60,89912,38,Sales,Los Angeles,Active,2.84,3.26,268,2018-03-30,1966-03-30,user177@company.com,+1-555-9328,6,8,4786
+178,John,Brown,46,67052,34,Operations,Phoenix,Active,3.06,4.24,14,2019-03-30,1980-03-30,user178@company.com,+1-555-6881,4,1,4404
+179,Emily,Miller,50,74181,14,Operations,Philadelphia,Active,5.23,3.63,306,2026-03-30,1976-03-30,user179@company.com,+1-555-2560,16,8,9685
+180,Anna,Davis,58,116805,30,HR,San Antonio,On Leave,3.9,4.41,332,2021-03-30,1968-03-30,user180@company.com,+1-555-2413,10,0,2941
+181,Anna,Miller,54,93601,12,Finance,Los Angeles,Active,2.5,1.61,281,2022-03-30,1972-03-30,user181@company.com,+1-555-7353,4,9,5221
+182,Anna,Williams,42,53213,21,HR,Phoenix,Active,2.38,4.68,249,2025-03-30,1984-03-30,user182@company.com,+1-555-2978,9,1,1892
+183,Chris,Rodriguez,23,79842,13,Marketing,Houston,Active,4.71,5.77,181,2024-03-30,2003-03-30,user183@company.com,+1-555-9289,1,6,7940
+184,Chris,Davis,22,109300,7,Operations,Chicago,Active,5.77,4.67,349,2020-03-30,2004-03-30,user184@company.com,+1-555-0278,14,0,7752
+185,Sarah,Brown,52,105068,15,Engineering,New York,On Leave,2.29,2.9,346,2026-03-30,1974-03-30,user185@company.com,+1-555-6999,2,9,5868
+186,John,Martinez,30,75805,12,Marketing,Phoenix,Inactive,4.68,5.37,153,2020-03-30,1996-03-30,user186@company.com,+1-555-7616,12,5,9930
+187,Jane,Brown,52,50716,4,Marketing,Phoenix,Active,2.11,4.27,263,2026-03-30,1974-03-30,user187@company.com,+1-555-6756,8,5,8563
+188,Mike,Jones,57,77537,27,Marketing,Houston,Active,5.38,2.33,203,2026-03-30,1969-03-30,user188@company.com,+1-555-6851,8,1,909
+189,Anna,Johnson,41,57848,23,Operations,Phoenix,Inactive,3.7,5.21,260,2017-03-30,1985-03-30,user189@company.com,+1-555-6070,18,0,9727
+190,Jane,Garcia,24,108616,16,Sales,San Antonio,On Leave,2.04,2.8,261,2020-03-30,2002-03-30,user190@company.com,+1-555-6515,17,2,9762
+191,Mike,Johnson,55,77261,32,Finance,Chicago,On Leave,5.34,3.83,101,2019-03-30,1971-03-30,user191@company.com,+1-555-2113,2,5,2273
+192,Anna,Brown,45,57947,6,Finance,Houston,Inactive,3.23,1.16,132,2019-03-30,1981-03-30,user192@company.com,+1-555-6941,6,5,8551
+193,Lisa,Miller,24,40127,6,HR,San Diego,Active,2.02,4.93,34,2025-03-30,2002-03-30,user193@company.com,+1-555-7006,10,6,366
+194,Tom,Martinez,27,94559,21,HR,Phoenix,Active,2.01,4.5,141,2018-03-30,1999-03-30,user194@company.com,+1-555-6780,0,6,1194
+195,Mike,Smith,45,85244,22,Marketing,Los Angeles,Active,2.84,5.41,287,2021-03-30,1981-03-30,user195@company.com,+1-555-6840,11,3,6797
+196,Chris,Garcia,23,65759,10,Sales,Phoenix,On Leave,2.2,2.6,21,2018-03-30,2003-03-30,user196@company.com,+1-555-3516,7,5,9292
+197,Mike,Johnson,32,78473,24,HR,Los Angeles,Inactive,3.41,1.55,183,2022-03-30,1994-03-30,user197@company.com,+1-555-6912,1,9,3082
+198,Sarah,Smith,37,81398,17,HR,San Diego,On Leave,4.36,2.81,71,2020-03-30,1989-03-30,user198@company.com,+1-555-1724,12,7,5755
+199,Mike,Martinez,30,51264,5,Finance,Chicago,Inactive,3.73,4.62,19,2018-03-30,1996-03-30,user199@company.com,+1-555-3151,3,2,5679
+200,John,Williams,44,93220,34,Operations,San Diego,Active,5.4,2.2,295,2022-03-30,1982-03-30,user200@company.com,+1-555-4205,11,7,8258
+201,Mike,Rodriguez,38,47297,30,Operations,Los Angeles,Active,5.01,1.22,113,2017-03-30,1988-03-30,user201@company.com,+1-555-9906,19,0,1783
+202,Jane,Jones,52,45534,39,Sales,San Diego,Active,4.72,5.28,293,2022-03-30,1974-03-30,user202@company.com,+1-555-3270,11,6,8922
+203,Anna,Garcia,54,68390,19,HR,New York,Active,4.02,2.55,9,2021-03-30,1972-03-30,user203@company.com,+1-555-9681,16,4,9360
+204,John,Garcia,25,56965,23,Finance,San Diego,Inactive,4.1,4.03,345,2025-03-30,2001-03-30,user204@company.com,+1-555-1564,3,2,6340
+205,David,Jones,33,119014,8,Finance,Houston,Active,3.68,2.07,187,2026-03-30,1993-03-30,user205@company.com,+1-555-2215,17,3,2641
+206,David,Garcia,38,111581,29,Engineering,San Antonio,Active,2.2,2.2,13,2025-03-30,1988-03-30,user206@company.com,+1-555-6465,14,9,4964
+207,Mike,Martinez,23,90517,1,Finance,New York,Active,3.06,2.45,74,2017-03-30,2003-03-30,user207@company.com,+1-555-8372,2,6,4144
+208,Anna,Garcia,31,40669,27,Sales,Phoenix,Active,2.17,4.46,20,2019-03-30,1995-03-30,user208@company.com,+1-555-9105,16,3,8406
+209,Mike,Williams,44,49901,11,Sales,New York,Active,2.52,4.89,325,2019-03-30,1982-03-30,user209@company.com,+1-555-7368,10,1,1608
+210,Jane,Johnson,54,104989,20,Finance,Philadelphia,Inactive,3.74,3.23,96,2017-03-30,1972-03-30,user210@company.com,+1-555-2963,8,6,8851
+211,Tom,Williams,51,44207,31,Marketing,San Antonio,Active,2.81,4.74,181,2025-03-30,1975-03-30,user211@company.com,+1-555-7897,16,5,2265
+212,Mike,Jones,58,101058,20,Engineering,Philadelphia,Active,4.09,4.79,40,2023-03-30,1968-03-30,user212@company.com,+1-555-2653,0,7,2012
+213,Mike,Miller,57,99777,3,HR,New York,On Leave,3.75,2.7,74,2018-03-30,1969-03-30,user213@company.com,+1-555-3643,13,8,1796
+214,Tom,Miller,22,53003,14,Engineering,San Antonio,Active,4.26,2.39,227,2020-03-30,2004-03-30,user214@company.com,+1-555-5349,8,9,973
+215,Lisa,Williams,43,44246,0,Operations,San Diego,Inactive,3.49,4.65,194,2023-03-30,1983-03-30,user215@company.com,+1-555-8495,0,4,2465
+216,Anna,Jones,51,58052,22,Sales,New York,Inactive,2.49,2.11,213,2018-03-30,1975-03-30,user216@company.com,+1-555-7551,15,9,6541
+217,Tom,Williams,32,93141,0,Engineering,Phoenix,Active,3.8,4.1,352,2022-03-30,1994-03-30,user217@company.com,+1-555-0729,11,2,330
+218,Mike,Davis,56,80243,30,Marketing,San Diego,Inactive,3.53,1.61,185,2026-03-30,1970-03-30,user218@company.com,+1-555-3322,1,0,2845
+219,Emily,Smith,47,64728,27,HR,San Diego,Active,1.11,5.37,155,2022-03-30,1979-03-30,user219@company.com,+1-555-8116,12,7,2000
+220,Jane,Rodriguez,30,115362,12,HR,New York,On Leave,5.25,2.98,91,2024-03-30,1996-03-30,user220@company.com,+1-555-2893,6,7,506
+221,Sarah,Smith,39,106067,38,HR,New York,Active,3.63,4.09,330,2018-03-30,1987-03-30,user221@company.com,+1-555-7813,19,5,2212
+222,Mike,Rodriguez,41,41234,35,Sales,Los Angeles,Active,2.7,3.96,154,2021-03-30,1985-03-30,user222@company.com,+1-555-9148,16,8,6751
+223,Tom,Jones,25,109162,9,HR,Philadelphia,On Leave,2.71,4.62,86,2026-03-30,2001-03-30,user223@company.com,+1-555-7421,7,0,2171
+224,Mike,Brown,24,41081,18,Sales,Houston,Active,5.14,2.6,193,2020-03-30,2002-03-30,user224@company.com,+1-555-3956,15,5,7269
+225,Emily,Rodriguez,58,57022,22,Finance,Chicago,Active,2.44,5.36,298,2019-03-30,1968-03-30,user225@company.com,+1-555-9673,14,8,6377
+226,John,Williams,53,87406,35,Operations,New York,Active,2.66,1.98,63,2020-03-30,1973-03-30,user226@company.com,+1-555-7702,13,2,3937
+227,John,Johnson,31,83948,27,Finance,New York,Active,1.47,3.32,194,2025-03-30,1995-03-30,user227@company.com,+1-555-5149,2,8,6614
+228,Chris,Rodriguez,47,65069,33,Operations,Chicago,Active,5.17,3.72,306,2026-03-30,1979-03-30,user228@company.com,+1-555-6675,4,2,5828
+229,Jane,Jones,30,46130,23,Sales,Los Angeles,Active,5.36,2.26,78,2017-03-30,1996-03-30,user229@company.com,+1-555-5887,17,8,2380
+230,Chris,Garcia,49,77296,1,HR,Houston,Inactive,1.66,5.1,161,2023-03-30,1977-03-30,user230@company.com,+1-555-9916,13,7,3909
+231,David,Brown,55,82819,35,Marketing,San Diego,Active,5.89,4.67,276,2019-03-30,1971-03-30,user231@company.com,+1-555-0782,11,6,789
+232,Emily,Brown,61,118535,25,Sales,San Antonio,Active,5,1.39,339,2021-03-30,1965-03-30,user232@company.com,+1-555-8862,8,3,6503
+233,Tom,Brown,46,45650,17,Sales,New York,Active,4.56,5.17,176,2025-03-30,1980-03-30,user233@company.com,+1-555-0120,17,2,750
+234,John,Davis,59,113805,2,Marketing,Los Angeles,Inactive,5.17,5.74,295,2024-03-30,1967-03-30,user234@company.com,+1-555-9362,12,9,8714
+235,Mike,Smith,47,89959,22,HR,San Diego,Active,3.61,1.89,47,2026-03-30,1979-03-30,user235@company.com,+1-555-3264,3,8,3500
+236,John,Johnson,24,97070,16,Finance,Chicago,On Leave,1.44,3.18,220,2020-03-30,2002-03-30,user236@company.com,+1-555-9876,8,3,533
+237,Anna,Miller,58,107789,20,Operations,New York,Active,1.63,1.27,6,2022-03-30,1968-03-30,user237@company.com,+1-555-3241,11,5,5457
+238,Mike,Rodriguez,49,53700,26,Sales,Los Angeles,Active,1.8,5.27,84,2019-03-30,1977-03-30,user238@company.com,+1-555-1610,9,9,6522
+239,Jane,Brown,45,75359,39,Operations,New York,Active,2.49,5.42,38,2023-03-30,1981-03-30,user239@company.com,+1-555-1337,1,9,7704
+240,Sarah,Williams,38,66214,22,Sales,Chicago,Active,3.74,5.51,337,2024-03-30,1988-03-30,user240@company.com,+1-555-5170,11,9,6126
+241,John,Jones,46,45397,30,Sales,San Diego,Active,4.86,1.1,112,2020-03-30,1980-03-30,user241@company.com,+1-555-2488,4,9,1071
+242,Tom,Johnson,31,45748,3,Sales,Phoenix,On Leave,5.59,5.41,206,2023-03-30,1995-03-30,user242@company.com,+1-555-3132,7,6,3594
+243,Sarah,Brown,48,70231,17,Finance,Los Angeles,Active,5.95,5.27,294,2018-03-30,1978-03-30,user243@company.com,+1-555-1353,14,7,6418
+244,Jane,Johnson,38,98419,16,Marketing,San Diego,On Leave,3.63,5.33,355,2026-03-30,1988-03-30,user244@company.com,+1-555-9063,17,3,2967
+245,Anna,Williams,33,84848,27,Finance,San Antonio,Active,2.22,5.2,76,2019-03-30,1993-03-30,user245@company.com,+1-555-7081,0,8,69
+246,Tom,Jones,56,98961,51,Finance,Houston,On Leave,2.55,2.33,48,2024-03-30,1970-03-30,user246@company.com,+1-555-5292,3,8,6173
+247,Chris,Johnson,29,117191,1,Sales,Philadelphia,Inactive,1.85,2.35,332,2019-03-30,1997-03-30,user247@company.com,+1-555-3050,10,4,725
+248,Lisa,Garcia,42,98589,12,Engineering,New York,On Leave,3.48,5.91,213,2026-03-30,1984-03-30,user248@company.com,+1-555-5721,4,1,5879
+249,Anna,Williams,46,43409,33,Operations,Houston,Active,2.67,4.88,258,2018-03-30,1980-03-30,user249@company.com,+1-555-5346,6,6,2538
+250,Mike,Johnson,34,118040,27,Finance,San Diego,Inactive,3.99,3.45,281,2026-03-30,1992-03-30,user250@company.com,+1-555-6431,7,9,7262
+251,Anna,Johnson,26,48217,1,Marketing,Philadelphia,Active,5.67,3.91,31,2022-03-30,2000-03-30,user251@company.com,+1-555-6939,13,4,5289
+252,Emily,Jones,33,65283,15,Marketing,New York,Inactive,5.21,1.16,349,2024-03-30,1993-03-30,user252@company.com,+1-555-0777,19,8,5960
+253,Lisa,Martinez,50,86692,2,Finance,Phoenix,Active,2.15,2.7,193,2024-03-30,1976-03-30,user253@company.com,+1-555-0983,5,9,4075
+254,Sarah,Smith,60,45115,32,Engineering,San Diego,Inactive,2.74,2.56,116,2026-03-30,1966-03-30,user254@company.com,+1-555-3523,18,2,4373
+255,Jane,Johnson,55,81937,17,Operations,New York,Active,1.46,4.77,189,2022-03-30,1971-03-30,user255@company.com,+1-555-3025,17,8,2135
+256,Chris,Garcia,43,115287,1,Sales,San Antonio,Active,3.67,4.46,109,2020-03-30,1983-03-30,user256@company.com,+1-555-0966,1,0,6637
+257,Jane,Johnson,42,74226,29,Engineering,San Diego,Inactive,5.84,2.41,276,2020-03-30,1984-03-30,user257@company.com,+1-555-2347,9,3,9245
+258,Jane,Williams,58,101943,52,Finance,Phoenix,On Leave,5.03,1.1,221,2019-03-30,1968-03-30,user258@company.com,+1-555-5915,5,7,8491
+259,David,Davis,34,110423,11,HR,New York,Inactive,3.71,4.93,96,2022-03-30,1992-03-30,user259@company.com,+1-555-6660,6,1,6090
+260,Lisa,Rodriguez,47,118380,45,Engineering,Los Angeles,Active,5.96,3.49,79,2017-03-30,1979-03-30,user260@company.com,+1-555-3812,3,3,3071
+261,Chris,Williams,33,97794,25,Engineering,Houston,Inactive,4.42,3.96,70,2017-03-30,1993-03-30,user261@company.com,+1-555-1275,5,5,531
+262,John,Garcia,57,115260,25,Marketing,Chicago,Active,4.14,5.51,171,2022-03-30,1969-03-30,user262@company.com,+1-555-6739,0,8,7302
+263,Sarah,Rodriguez,42,97257,35,Marketing,Philadelphia,On Leave,5.12,2.8,294,2023-03-30,1984-03-30,user263@company.com,+1-555-7100,19,3,6243
+264,Tom,Smith,43,62246,8,Marketing,Phoenix,On Leave,4.9,4.19,55,2023-03-30,1983-03-30,user264@company.com,+1-555-2127,10,8,5082
+265,Tom,Jones,25,46564,1,Finance,San Antonio,Inactive,5.68,2.13,231,2022-03-30,2001-03-30,user265@company.com,+1-555-9368,2,9,141
+266,Mike,Rodriguez,55,47699,37,Marketing,San Antonio,Active,4.8,5.21,207,2019-03-30,1971-03-30,user266@company.com,+1-555-0640,1,5,8867
+267,Tom,Garcia,53,76070,19,Marketing,Chicago,Active,1.65,3.09,55,2021-03-30,1973-03-30,user267@company.com,+1-555-4740,6,6,2197
+268,Mike,Jones,45,99279,26,Sales,San Antonio,Active,1.83,3.22,97,2021-03-30,1981-03-30,user268@company.com,+1-555-5348,19,8,5577
+269,Tom,Garcia,50,107974,4,Finance,New York,Active,4.6,1.98,331,2017-03-30,1976-03-30,user269@company.com,+1-555-4359,0,8,5812
+270,Jane,Johnson,35,88624,12,Engineering,Los Angeles,Active,2.07,4.64,36,2018-03-30,1991-03-30,user270@company.com,+1-555-9931,8,9,5137
+271,Sarah,Jones,37,46112,14,Engineering,Phoenix,Active,1.78,3.35,103,2017-03-30,1989-03-30,user271@company.com,+1-555-0910,12,9,1584
+272,Anna,Miller,27,88309,20,Sales,Los Angeles,Active,5.32,5.65,285,2026-03-30,1999-03-30,user272@company.com,+1-555-6187,9,2,1494
+273,Emily,Garcia,29,102860,23,Marketing,San Antonio,Inactive,5.94,4.41,94,2017-03-30,1997-03-30,user273@company.com,+1-555-3327,10,5,3590
+274,Emily,Miller,56,95230,10,Marketing,Phoenix,Active,1.77,2.05,193,2022-03-30,1970-03-30,user274@company.com,+1-555-2034,3,7,4162
+275,Emily,Miller,58,61272,8,HR,San Antonio,Active,3.16,4.8,339,2019-03-30,1968-03-30,user275@company.com,+1-555-6387,2,8,7678
+276,Jane,Williams,52,90299,3,Sales,San Antonio,On Leave,3.68,5.39,326,2019-03-30,1974-03-30,user276@company.com,+1-555-3826,16,0,4228
+277,Chris,Davis,24,106988,19,Marketing,New York,On Leave,4.49,1.59,85,2026-03-30,2002-03-30,user277@company.com,+1-555-4655,18,2,6815
+278,David,Brown,24,95157,15,Sales,Chicago,Active,1.01,4.1,8,2018-03-30,2002-03-30,user278@company.com,+1-555-0818,19,9,6083
+279,Chris,Martinez,43,70589,25,HR,Houston,Active,1.12,3.85,204,2026-03-30,1983-03-30,user279@company.com,+1-555-0518,12,3,6459
+280,Emily,Jones,50,84968,21,Finance,San Antonio,Active,2.25,4.93,85,2018-03-30,1976-03-30,user280@company.com,+1-555-1480,11,5,750
+281,Sarah,Jones,24,82612,3,HR,San Antonio,Active,4,1.01,67,2023-03-30,2002-03-30,user281@company.com,+1-555-4467,13,5,1878
+282,David,Brown,57,47665,28,Operations,Los Angeles,Active,3.52,4.68,327,2020-03-30,1969-03-30,user282@company.com,+1-555-9278,12,7,8912
+283,Mike,Williams,24,114197,0,Finance,San Diego,Active,4.19,4.13,211,2024-03-30,2002-03-30,user283@company.com,+1-555-3780,13,5,1857
+284,John,Garcia,30,67816,23,HR,Philadelphia,Active,4.3,3.05,125,2021-03-30,1996-03-30,user284@company.com,+1-555-6146,9,0,4039
+285,Anna,Brown,37,98145,14,Finance,San Diego,Active,5.87,2.2,328,2021-03-30,1989-03-30,user285@company.com,+1-555-1147,17,1,5517
+286,Mike,Garcia,52,84471,12,HR,New York,Inactive,5.96,2.28,8,2018-03-30,1974-03-30,user286@company.com,+1-555-5771,2,7,1378
+287,Sarah,Brown,22,43535,1,Engineering,Houston,Active,4.73,3.64,279,2025-03-30,2004-03-30,user287@company.com,+1-555-9197,13,8,9044
+288,Mike,Martinez,61,51513,58,HR,San Diego,Inactive,3.15,1.9,16,2023-03-30,1965-03-30,user288@company.com,+1-555-4185,12,6,506
+289,Mike,Martinez,51,41138,47,Engineering,Chicago,On Leave,2.43,2.29,14,2024-03-30,1975-03-30,user289@company.com,+1-555-1056,14,3,9688
+290,Anna,Johnson,30,75958,25,Engineering,Los Angeles,On Leave,1.71,1.43,126,2017-03-30,1996-03-30,user290@company.com,+1-555-0182,1,6,2864
+291,Lisa,Rodriguez,33,55165,1,HR,San Diego,Active,1.62,3.35,255,2022-03-30,1993-03-30,user291@company.com,+1-555-2789,16,5,8449
+292,Anna,Martinez,35,101473,33,Marketing,Phoenix,Active,1.07,2.58,230,2024-03-30,1991-03-30,user292@company.com,+1-555-5073,9,9,1938
+293,Sarah,Johnson,29,67638,18,Marketing,New York,Active,1.43,2.41,16,2025-03-30,1997-03-30,user293@company.com,+1-555-9424,12,5,4984
+294,Emily,Williams,45,89680,24,HR,San Diego,Active,1.51,2.47,340,2018-03-30,1981-03-30,user294@company.com,+1-555-0265,3,5,843
+295,Sarah,Rodriguez,57,115450,16,Engineering,Philadelphia,Inactive,5.37,3.49,236,2024-03-30,1969-03-30,user295@company.com,+1-555-0600,14,7,4735
+296,Lisa,Miller,29,108904,14,Finance,Houston,Active,4.74,2.81,277,2022-03-30,1997-03-30,user296@company.com,+1-555-1614,9,6,9943
+297,Sarah,Smith,52,43221,15,Marketing,New York,Inactive,2.3,3.22,159,2019-03-30,1974-03-30,user297@company.com,+1-555-8798,2,7,5625
+298,Sarah,Johnson,45,56681,43,Sales,New York,On Leave,4.35,1.97,312,2022-03-30,1981-03-30,user298@company.com,+1-555-6871,0,3,8181
+299,John,Brown,32,83078,8,Operations,Los Angeles,Active,1.91,4.12,275,2024-03-30,1994-03-30,user299@company.com,+1-555-5410,13,0,429
+300,Anna,Martinez,25,86967,7,Engineering,San Diego,Inactive,1.06,2.06,17,2023-03-30,2001-03-30,user300@company.com,+1-555-0883,16,3,9531
+301,David,Smith,47,55537,21,Finance,Los Angeles,On Leave,4.28,4.77,306,2017-03-30,1979-03-30,user301@company.com,+1-555-1853,2,1,4532
+302,John,Brown,28,87490,3,Finance,Houston,On Leave,3.53,5.77,226,2026-03-30,1998-03-30,user302@company.com,+1-555-5701,2,4,4372
+303,Lisa,Brown,47,62419,46,Marketing,Philadelphia,Active,4.21,5.96,86,2021-03-30,1979-03-30,user303@company.com,+1-555-2445,16,0,2988
+304,Chris,Smith,22,56737,1,Sales,Phoenix,Inactive,3.13,4.08,251,2020-03-30,2004-03-30,user304@company.com,+1-555-4231,18,3,1154
+305,Tom,Davis,35,55082,1,Sales,New York,Active,2.09,3.66,320,2020-03-30,1991-03-30,user305@company.com,+1-555-8773,10,3,7805
+306,David,Garcia,36,52574,15,HR,Houston,Active,4.43,4.99,160,2024-03-30,1990-03-30,user306@company.com,+1-555-4083,5,2,6330
+307,Sarah,Rodriguez,60,77231,38,HR,San Diego,Active,5.22,2.57,336,2025-03-30,1966-03-30,user307@company.com,+1-555-3952,0,6,2158
+308,Jane,Brown,32,64264,1,Marketing,Houston,On Leave,1.37,5.39,235,2022-03-30,1994-03-30,user308@company.com,+1-555-3310,10,6,1720
+309,Jane,Davis,22,104585,8,Engineering,Philadelphia,Active,3.71,3.88,199,2022-03-30,2004-03-30,user309@company.com,+1-555-1920,16,7,829
+310,Jane,Smith,29,115015,22,Sales,New York,Active,2.42,3.76,172,2025-03-30,1997-03-30,user310@company.com,+1-555-0022,4,6,3955
+311,Jane,Smith,59,95776,30,Operations,Chicago,Active,3.7,1.41,27,2017-03-30,1967-03-30,user311@company.com,+1-555-0220,13,6,2029
+312,David,Martinez,39,69765,29,HR,New York,Inactive,5.16,4.2,340,2020-03-30,1987-03-30,user312@company.com,+1-555-4894,3,0,5866
+313,Emily,Davis,22,112327,4,Marketing,Chicago,Active,4.25,2.52,155,2026-03-30,2004-03-30,user313@company.com,+1-555-3587,19,3,1730
+314,Anna,Garcia,52,111604,42,Engineering,New York,Inactive,1.88,3.36,265,2022-03-30,1974-03-30,user314@company.com,+1-555-5591,15,2,5140
+315,Emily,Rodriguez,28,118111,27,Finance,Houston,Active,4.47,2.42,16,2019-03-30,1998-03-30,user315@company.com,+1-555-0885,8,7,9077
+316,Emily,Rodriguez,55,73600,21,Sales,Philadelphia,Inactive,2.74,3.15,189,2022-03-30,1971-03-30,user316@company.com,+1-555-8378,13,8,7005
+317,Mike,Williams,49,114005,11,Finance,Phoenix,Inactive,4.35,2.92,359,2023-03-30,1977-03-30,user317@company.com,+1-555-4792,10,4,9343
+318,Mike,Garcia,39,59560,24,HR,New York,On Leave,5.89,3.81,343,2026-03-30,1987-03-30,user318@company.com,+1-555-4623,9,0,2101
+319,Jane,Miller,55,102718,26,Finance,Chicago,Active,4.24,2.33,162,2024-03-30,1971-03-30,user319@company.com,+1-555-0126,9,9,9390
+320,Emily,Miller,53,40131,19,Sales,San Antonio,On Leave,4.33,5.15,229,2023-03-30,1973-03-30,user320@company.com,+1-555-5438,16,5,7445
+321,Tom,Johnson,31,108587,2,Engineering,New York,Active,4.63,1.64,51,2026-03-30,1995-03-30,user321@company.com,+1-555-7865,7,7,9910
+322,Jane,Brown,61,105611,50,Marketing,Phoenix,On Leave,2.57,2.28,220,2017-03-30,1965-03-30,user322@company.com,+1-555-9805,17,2,7780
+323,John,Johnson,36,49362,7,Marketing,San Diego,Inactive,4.72,5.41,156,2022-03-30,1990-03-30,user323@company.com,+1-555-6084,5,2,9894
+324,Lisa,Davis,34,42085,22,Engineering,Phoenix,Inactive,3.5,1.97,9,2021-03-30,1992-03-30,user324@company.com,+1-555-4881,14,6,6134
+325,David,Johnson,33,115705,11,Finance,Philadelphia,On Leave,4.71,2.36,111,2021-03-30,1993-03-30,user325@company.com,+1-555-5720,1,8,1875
+326,Lisa,Jones,49,118357,45,Engineering,San Antonio,Active,5.66,3.59,114,2021-03-30,1977-03-30,user326@company.com,+1-555-3412,17,7,7351
+327,Chris,Garcia,55,55551,28,Sales,San Diego,Inactive,3.9,3.64,170,2022-03-30,1971-03-30,user327@company.com,+1-555-0573,11,8,9353
+328,Anna,Smith,22,104293,17,Operations,San Antonio,Active,2.89,2.85,153,2023-03-30,2004-03-30,user328@company.com,+1-555-2260,3,8,4112
+329,Mike,Williams,27,109575,18,Marketing,San Antonio,Active,1.97,2.5,34,2018-03-30,1999-03-30,user329@company.com,+1-555-0455,0,0,2721
+330,Emily,Brown,55,97875,39,Engineering,Houston,On Leave,4.5,2.97,236,2023-03-30,1971-03-30,user330@company.com,+1-555-4523,8,0,2629
+331,Sarah,Jones,39,65734,18,HR,San Antonio,Active,1.1,3.1,96,2019-03-30,1987-03-30,user331@company.com,+1-555-2780,13,4,3558
+332,Lisa,Davis,44,104285,17,Engineering,New York,Inactive,4.94,4.33,151,2022-03-30,1982-03-30,user332@company.com,+1-555-4306,1,4,4126
+333,Tom,Miller,23,56620,15,Operations,Los Angeles,On Leave,4.66,3.09,150,2019-03-30,2003-03-30,user333@company.com,+1-555-7608,12,1,354
+334,Emily,Smith,29,75624,3,Marketing,Phoenix,Active,2.21,4.42,219,2017-03-30,1997-03-30,user334@company.com,+1-555-5691,0,6,9784
+335,Jane,Smith,38,71360,29,Operations,Phoenix,Inactive,3.1,2.86,275,2018-03-30,1988-03-30,user335@company.com,+1-555-6782,19,6,254
+336,Mike,Williams,22,89600,15,Finance,San Diego,Inactive,2.54,1.42,298,2021-03-30,2004-03-30,user336@company.com,+1-555-3047,3,7,7161
+337,Emily,Williams,51,68982,25,Marketing,San Antonio,On Leave,4.64,2.49,86,2026-03-30,1975-03-30,user337@company.com,+1-555-4409,5,2,5568
+338,Sarah,Garcia,45,50834,6,Finance,New York,Active,4.95,4.05,353,2020-03-30,1981-03-30,user338@company.com,+1-555-0351,13,4,3686
+339,Tom,Brown,42,51025,17,Operations,San Diego,Active,5.78,3.4,323,2022-03-30,1984-03-30,user339@company.com,+1-555-1308,2,6,6691
+340,Lisa,Jones,50,56452,17,Finance,San Antonio,On Leave,4.92,4.21,64,2019-03-30,1976-03-30,user340@company.com,+1-555-1687,19,4,6471
+341,Lisa,Jones,45,45654,0,Marketing,Houston,Active,2.44,1.18,306,2021-03-30,1981-03-30,user341@company.com,+1-555-6509,3,3,1024
+342,Chris,Garcia,29,107716,12,Sales,San Antonio,Inactive,5.69,2.8,48,2024-03-30,1997-03-30,user342@company.com,+1-555-3470,16,5,3321
+343,David,Rodriguez,43,58081,13,Finance,Philadelphia,On Leave,3.78,5.64,85,2018-03-30,1983-03-30,user343@company.com,+1-555-3436,8,0,1678
+344,Mike,Johnson,53,60331,26,HR,Philadelphia,Active,2.31,3.59,291,2026-03-30,1973-03-30,user344@company.com,+1-555-4545,15,0,1860
+345,David,Williams,48,49902,23,Operations,Phoenix,Active,5.39,5.41,61,2021-03-30,1978-03-30,user345@company.com,+1-555-7023,1,7,8290
+346,Mike,Garcia,44,118375,34,Engineering,San Antonio,On Leave,4.8,5.99,56,2024-03-30,1982-03-30,user346@company.com,+1-555-2804,11,9,2462
+347,Emily,Davis,49,82254,2,Marketing,Chicago,Active,5.48,2.22,274,2022-03-30,1977-03-30,user347@company.com,+1-555-1691,13,2,8401
+348,Chris,Williams,35,119113,30,Sales,Chicago,On Leave,2.84,2.1,45,2024-03-30,1991-03-30,user348@company.com,+1-555-8651,8,6,8875
+349,David,Johnson,36,111882,24,Finance,San Antonio,Active,5.99,4.83,343,2023-03-30,1990-03-30,user349@company.com,+1-555-4367,12,3,1110
+350,Tom,Rodriguez,32,92353,0,Engineering,Phoenix,Active,5.68,3.17,0,2018-03-30,1994-03-30,user350@company.com,+1-555-0083,18,4,9843
+351,Sarah,Johnson,45,111262,33,Marketing,San Diego,Inactive,5.9,4,308,2025-03-30,1981-03-30,user351@company.com,+1-555-9665,5,5,1471
+352,Mike,Brown,26,63854,3,HR,San Antonio,On Leave,1.58,4.68,72,2025-03-30,2000-03-30,user352@company.com,+1-555-4587,10,5,1080
+353,Chris,Smith,35,78748,5,Sales,Houston,Active,1.78,4.31,112,2019-03-30,1991-03-30,user353@company.com,+1-555-9080,1,3,7029
+354,Emily,Rodriguez,51,90324,50,Marketing,Phoenix,Inactive,2.83,2.1,278,2021-03-30,1975-03-30,user354@company.com,+1-555-3232,9,2,1162
+355,John,Rodriguez,49,112397,20,Operations,Los Angeles,Inactive,3.06,2.37,255,2024-03-30,1977-03-30,user355@company.com,+1-555-6628,4,0,609
+356,Mike,Williams,48,50384,40,Finance,Los Angeles,Active,1.48,2.55,197,2017-03-30,1978-03-30,user356@company.com,+1-555-2463,1,7,8806
+357,Emily,Davis,57,107673,51,Operations,Chicago,Active,2.28,5.52,363,2022-03-30,1969-03-30,user357@company.com,+1-555-7314,9,5,4222
+358,Tom,Smith,49,60342,48,Marketing,Phoenix,Inactive,1.32,4.81,161,2019-03-30,1977-03-30,user358@company.com,+1-555-1732,8,5,5336
+359,Emily,Williams,33,52414,22,Finance,Philadelphia,Inactive,3.56,2.28,244,2025-03-30,1993-03-30,user359@company.com,+1-555-6071,10,3,9239
+360,Jane,Miller,25,89897,1,Engineering,Los Angeles,Active,4.22,1.97,358,2019-03-30,2001-03-30,user360@company.com,+1-555-6107,6,5,4576
+361,Emily,Brown,54,72555,24,Sales,Chicago,Inactive,2.8,3.63,241,2017-03-30,1972-03-30,user361@company.com,+1-555-0455,15,0,4510
+362,John,Smith,40,94108,38,Engineering,Houston,Active,5.09,2.34,66,2022-03-30,1986-03-30,user362@company.com,+1-555-4678,15,0,1095
+363,Mike,Brown,22,48853,9,Sales,New York,Inactive,2.84,1.76,112,2018-03-30,2004-03-30,user363@company.com,+1-555-0124,2,8,4604
+364,Lisa,Davis,26,86705,4,HR,Houston,Inactive,3.47,1.93,177,2017-03-30,2000-03-30,user364@company.com,+1-555-5753,3,7,6793
+365,Chris,Jones,52,60044,50,Sales,Philadelphia,Active,1.18,2.57,331,2024-03-30,1974-03-30,user365@company.com,+1-555-1807,2,8,4937
+366,Jane,Miller,24,45179,1,HR,New York,Active,2.7,5.53,325,2024-03-30,2002-03-30,user366@company.com,+1-555-3817,9,3,3582
+367,Sarah,Martinez,61,106949,20,Marketing,San Antonio,Active,4.71,3.82,297,2024-03-30,1965-03-30,user367@company.com,+1-555-5767,0,5,4692
+368,Chris,Brown,36,41978,35,Sales,Houston,On Leave,5.1,1.41,194,2024-03-30,1990-03-30,user368@company.com,+1-555-9829,9,0,4539
+369,Anna,Rodriguez,32,41463,22,Finance,San Diego,Active,2.72,4.18,288,2018-03-30,1994-03-30,user369@company.com,+1-555-9801,19,0,1414
+370,David,Garcia,26,110774,0,Marketing,Chicago,Inactive,2.82,5.19,89,2024-03-30,2000-03-30,user370@company.com,+1-555-8034,15,9,3961
+371,Lisa,Garcia,46,103296,5,Finance,Chicago,Active,3.61,2.81,295,2019-03-30,1980-03-30,user371@company.com,+1-555-1160,14,7,8712
+372,Anna,Brown,27,92954,21,HR,San Diego,Active,2.91,2.05,315,2019-03-30,1999-03-30,user372@company.com,+1-555-2362,3,3,6494
+373,Anna,Brown,51,82630,33,Marketing,Houston,Active,5.36,5.35,342,2020-03-30,1975-03-30,user373@company.com,+1-555-5122,1,4,8115
+374,Lisa,Smith,60,77227,19,Marketing,Philadelphia,Active,4.77,3.24,297,2023-03-30,1966-03-30,user374@company.com,+1-555-6971,11,1,9340
+375,Mike,Davis,28,78844,23,Operations,Houston,Active,4.03,4.94,57,2021-03-30,1998-03-30,user375@company.com,+1-555-5230,4,3,5959
+376,David,Jones,49,64334,30,Sales,Phoenix,Active,3.1,3,41,2018-03-30,1977-03-30,user376@company.com,+1-555-3851,11,5,5220
+377,Lisa,Martinez,51,80831,19,Engineering,Chicago,On Leave,4.05,3.15,246,2022-03-30,1975-03-30,user377@company.com,+1-555-6130,17,5,5947
+378,Lisa,Garcia,48,103336,47,HR,Chicago,Inactive,1.4,1.5,259,2023-03-30,1978-03-30,user378@company.com,+1-555-2055,17,7,2689
+379,Mike,Williams,47,104834,21,Finance,Chicago,Active,1.86,4.34,53,2019-03-30,1979-03-30,user379@company.com,+1-555-8979,8,4,2602
+380,Chris,Davis,44,105705,30,Operations,New York,On Leave,4.03,3.98,309,2018-03-30,1982-03-30,user380@company.com,+1-555-1740,18,2,8981
+381,John,Martinez,56,75592,22,Sales,New York,Active,1.12,4.89,320,2019-03-30,1970-03-30,user381@company.com,+1-555-1879,0,5,2097
+382,Jane,Jones,22,80659,2,Marketing,Chicago,On Leave,1.58,2.39,317,2017-03-30,2004-03-30,user382@company.com,+1-555-1663,4,7,8395
+383,Mike,Jones,61,60292,6,Finance,San Antonio,Active,5.5,2.3,63,2026-03-30,1965-03-30,user383@company.com,+1-555-5187,12,9,4244
+384,John,Johnson,31,66398,7,Finance,Los Angeles,Active,1.98,3.21,105,2024-03-30,1995-03-30,user384@company.com,+1-555-3413,18,9,2129
+385,Jane,Brown,22,94966,5,Engineering,San Diego,Active,5.31,3.1,320,2019-03-30,2004-03-30,user385@company.com,+1-555-0726,3,7,1365
+386,Chris,Rodriguez,43,84551,35,Engineering,Phoenix,Active,4.06,3.11,307,2022-03-30,1983-03-30,user386@company.com,+1-555-4283,6,2,8342
+387,Lisa,Martinez,31,87640,24,Engineering,San Diego,On Leave,4.04,4.03,175,2025-03-30,1995-03-30,user387@company.com,+1-555-7455,0,2,160
+388,Jane,Johnson,24,91752,18,Sales,New York,Active,5.2,4.81,139,2026-03-30,2002-03-30,user388@company.com,+1-555-2273,5,9,6250
+389,Mike,Davis,53,67276,25,Engineering,Philadelphia,Inactive,5.53,5.83,40,2026-03-30,1973-03-30,user389@company.com,+1-555-9041,12,0,6090
+390,Anna,Garcia,56,119165,54,HR,San Antonio,Active,3.91,4.94,303,2018-03-30,1970-03-30,user390@company.com,+1-555-0189,0,7,8066
+391,Sarah,Brown,58,61889,57,Finance,San Diego,On Leave,3.01,5.75,306,2021-03-30,1968-03-30,user391@company.com,+1-555-6987,6,9,3164
+392,Anna,Brown,45,72681,18,Finance,New York,Active,4.11,3.4,61,2018-03-30,1981-03-30,user392@company.com,+1-555-7728,12,1,794
+393,Sarah,Smith,38,85929,26,Engineering,New York,Inactive,3.77,4.57,360,2018-03-30,1988-03-30,user393@company.com,+1-555-4755,7,8,1258
+394,Emily,Johnson,47,115413,11,Finance,San Diego,Inactive,2.97,2.06,206,2019-03-30,1979-03-30,user394@company.com,+1-555-1242,13,2,3790
+395,Sarah,Martinez,52,96779,50,Sales,Philadelphia,On Leave,3.63,2.52,267,2022-03-30,1974-03-30,user395@company.com,+1-555-5099,3,6,5336
+396,Anna,Brown,34,88125,1,HR,San Antonio,Active,2.15,3.55,34,2021-03-30,1992-03-30,user396@company.com,+1-555-5055,6,5,8790
+397,Tom,Johnson,25,95000,6,Finance,San Antonio,On Leave,4.87,3.81,32,2026-03-30,2001-03-30,user397@company.com,+1-555-2256,1,9,1425
+398,Sarah,Smith,24,72489,19,Finance,Phoenix,Inactive,1.85,4.82,239,2026-03-30,2002-03-30,user398@company.com,+1-555-0003,13,7,6642
+399,Tom,Martinez,38,85617,12,Marketing,Philadelphia,Active,3.38,3.47,30,2019-03-30,1988-03-30,user399@company.com,+1-555-4707,5,8,6339
+400,Mike,Martinez,33,48523,26,HR,Houston,Inactive,5.12,3.57,117,2018-03-30,1993-03-30,user400@company.com,+1-555-4188,16,3,2138
+401,John,Jones,43,81897,22,Finance,Los Angeles,Inactive,5.07,5.36,171,2020-03-30,1983-03-30,user401@company.com,+1-555-3805,18,3,4038
+402,Chris,Martinez,41,104565,35,Finance,New York,Active,4.1,3.06,265,2026-03-30,1985-03-30,user402@company.com,+1-555-3082,5,8,2395
+403,Emily,Davis,50,66855,43,HR,Los Angeles,Active,4.72,4.14,110,2026-03-30,1976-03-30,user403@company.com,+1-555-3249,10,0,8781
+404,John,Williams,61,60360,46,Marketing,Philadelphia,Inactive,4.34,2.46,50,2017-03-30,1965-03-30,user404@company.com,+1-555-6119,19,8,6130
+405,John,Jones,43,90450,11,Finance,Phoenix,Active,3.41,2.73,114,2025-03-30,1983-03-30,user405@company.com,+1-555-3337,16,1,9375
+406,John,Smith,47,45680,35,HR,New York,On Leave,3.07,1.03,188,2018-03-30,1979-03-30,user406@company.com,+1-555-1928,7,9,3836
+407,Lisa,Williams,29,99963,7,Engineering,San Antonio,Active,5.49,5.23,276,2021-03-30,1997-03-30,user407@company.com,+1-555-7621,8,9,3287
+408,Mike,Smith,43,53259,39,Operations,San Diego,Active,3.93,3.28,28,2024-03-30,1983-03-30,user408@company.com,+1-555-8623,15,4,3029
+409,Anna,Williams,58,42517,33,Finance,San Diego,On Leave,4.7,5.66,190,2019-03-30,1968-03-30,user409@company.com,+1-555-5758,4,1,6277
+410,Chris,Miller,22,92412,6,Marketing,Philadelphia,Active,4.65,3.62,66,2022-03-30,2004-03-30,user410@company.com,+1-555-5264,8,6,5089
+411,John,Brown,22,43553,17,Finance,San Diego,Active,1.79,3.41,76,2017-03-30,2004-03-30,user411@company.com,+1-555-4616,19,0,982
+412,Jane,Williams,30,88710,25,Marketing,San Antonio,Inactive,1.25,1.13,102,2026-03-30,1996-03-30,user412@company.com,+1-555-7173,14,0,4165
+413,Tom,Williams,61,47502,3,Sales,San Antonio,Active,1.9,1.21,116,2019-03-30,1965-03-30,user413@company.com,+1-555-2501,14,9,2157
+414,Emily,Jones,42,63319,1,HR,Los Angeles,Active,3.69,3.75,96,2023-03-30,1984-03-30,user414@company.com,+1-555-7414,19,5,4196
+415,David,Johnson,49,97020,43,Sales,San Diego,Inactive,3.9,2.97,32,2024-03-30,1977-03-30,user415@company.com,+1-555-9843,10,7,9748
+416,Jane,Brown,37,104736,28,HR,Houston,On Leave,3.16,2.56,159,2021-03-30,1989-03-30,user416@company.com,+1-555-8343,5,3,7269
+417,Mike,Johnson,51,62661,17,Marketing,Chicago,Inactive,2.42,3.68,203,2019-03-30,1975-03-30,user417@company.com,+1-555-9586,19,7,6458
+418,Sarah,Miller,35,56707,24,HR,New York,On Leave,4.35,4.8,359,2026-03-30,1991-03-30,user418@company.com,+1-555-2076,7,1,9763
+419,Lisa,Brown,41,104986,0,HR,New York,On Leave,1.25,3.59,115,2019-03-30,1985-03-30,user419@company.com,+1-555-3966,7,7,9133
+420,Anna,Garcia,25,104744,21,Marketing,Phoenix,Active,4.86,3.65,225,2021-03-30,2001-03-30,user420@company.com,+1-555-8241,17,5,2087
+421,Anna,Miller,32,45983,13,Engineering,Los Angeles,Active,1.18,2.62,96,2026-03-30,1994-03-30,user421@company.com,+1-555-8084,4,0,9013
+422,Anna,Rodriguez,60,58609,11,Marketing,Philadelphia,Active,1.12,1.2,285,2019-03-30,1966-03-30,user422@company.com,+1-555-6513,18,1,2897
+423,Chris,Garcia,39,65435,15,Operations,Los Angeles,Active,3.59,4.85,0,2022-03-30,1987-03-30,user423@company.com,+1-555-9130,17,1,1998
+424,Sarah,Johnson,61,80077,13,Sales,San Antonio,Active,4.93,4.89,120,2022-03-30,1965-03-30,user424@company.com,+1-555-4507,0,2,8243
+425,Mike,Johnson,23,61445,0,Engineering,Philadelphia,Active,5.96,4.86,47,2020-03-30,2003-03-30,user425@company.com,+1-555-8526,7,8,8752
+426,Anna,Miller,61,79475,11,Finance,San Diego,Inactive,4.12,1.52,168,2018-03-30,1965-03-30,user426@company.com,+1-555-7078,15,8,9737
+427,Sarah,Smith,22,81193,6,Operations,Chicago,Active,3.78,2.73,297,2023-03-30,2004-03-30,user427@company.com,+1-555-3860,15,3,9772
+428,Tom,Rodriguez,54,46416,3,HR,Philadelphia,On Leave,4.81,3.74,276,2020-03-30,1972-03-30,user428@company.com,+1-555-3969,2,7,9355
+429,Emily,Williams,41,54909,19,Sales,New York,Inactive,1.24,4.53,89,2021-03-30,1985-03-30,user429@company.com,+1-555-4133,13,2,1186
+430,Jane,Rodriguez,50,113179,1,Engineering,Los Angeles,Active,1.74,3.43,203,2023-03-30,1976-03-30,user430@company.com,+1-555-1949,4,2,5158
+431,Emily,Jones,50,114387,42,Finance,Philadelphia,On Leave,3.83,3.53,36,2024-03-30,1976-03-30,user431@company.com,+1-555-3749,9,1,9585
+432,Anna,Brown,32,55519,10,Marketing,Los Angeles,Active,1.48,1.37,325,2026-03-30,1994-03-30,user432@company.com,+1-555-4990,15,7,2448
+433,Jane,Jones,61,108360,40,Finance,Los Angeles,Active,2.71,4.88,57,2018-03-30,1965-03-30,user433@company.com,+1-555-9019,3,5,644
+434,Lisa,Garcia,38,77438,10,Operations,Phoenix,Inactive,2.62,3.15,30,2022-03-30,1988-03-30,user434@company.com,+1-555-4553,12,0,9857
+435,Emily,Smith,41,98221,36,Marketing,Chicago,On Leave,3.32,2.37,221,2018-03-30,1985-03-30,user435@company.com,+1-555-2875,14,4,1563
+436,Jane,Williams,32,62349,22,Operations,Phoenix,Active,3.24,1.27,103,2024-03-30,1994-03-30,user436@company.com,+1-555-6035,16,3,8392
+437,Anna,Brown,61,89033,26,HR,New York,Active,1.87,5.29,141,2023-03-30,1965-03-30,user437@company.com,+1-555-7687,14,7,986
+438,Tom,Rodriguez,38,94278,25,Finance,Philadelphia,Inactive,4.2,4.44,12,2026-03-30,1988-03-30,user438@company.com,+1-555-4512,17,7,6229
+439,Chris,Brown,35,97202,0,Marketing,Houston,On Leave,4.02,2.9,310,2021-03-30,1991-03-30,user439@company.com,+1-555-2445,3,9,9390
+440,Mike,Williams,31,91748,24,Finance,Phoenix,On Leave,3.52,1.22,228,2022-03-30,1995-03-30,user440@company.com,+1-555-8001,2,4,1526
+441,John,Rodriguez,37,61428,4,Marketing,San Antonio,Inactive,2.55,3.44,124,2022-03-30,1989-03-30,user441@company.com,+1-555-6852,16,3,2872
+442,Mike,Johnson,37,89481,22,Marketing,San Diego,Inactive,1.95,1.45,143,2024-03-30,1989-03-30,user442@company.com,+1-555-2178,5,1,1315
+443,Lisa,Johnson,44,44782,40,Operations,San Antonio,Active,2.31,4.94,55,2017-03-30,1982-03-30,user443@company.com,+1-555-3018,6,9,6823
+444,David,Garcia,61,74895,24,Engineering,Houston,On Leave,1.92,4.51,239,2017-03-30,1965-03-30,user444@company.com,+1-555-4188,14,3,6459
+445,Emily,Brown,61,108508,58,Sales,Los Angeles,Active,4.14,1.42,106,2021-03-30,1965-03-30,user445@company.com,+1-555-4362,10,9,5068
+446,Anna,Brown,45,57379,33,Sales,Philadelphia,On Leave,2.49,3.34,301,2025-03-30,1981-03-30,user446@company.com,+1-555-6431,5,0,4295
+447,Tom,Williams,31,114215,23,Marketing,Chicago,Active,5.12,3.16,136,2024-03-30,1995-03-30,user447@company.com,+1-555-1064,1,3,4257
+448,John,Smith,39,62661,30,Marketing,San Diego,Active,2.83,3.85,352,2017-03-30,1987-03-30,user448@company.com,+1-555-2100,7,5,1135
+449,Tom,Davis,58,94691,20,Sales,San Antonio,Active,1.48,2.3,318,2026-03-30,1968-03-30,user449@company.com,+1-555-7576,8,7,8435
+450,Tom,Martinez,32,69555,19,Operations,Philadelphia,Active,5,4.52,55,2026-03-30,1994-03-30,user450@company.com,+1-555-5987,16,5,7627
+451,Anna,Martinez,39,103690,27,Sales,Chicago,Inactive,4.12,1.54,328,2019-03-30,1987-03-30,user451@company.com,+1-555-9446,11,6,7914
+452,Anna,Garcia,61,67151,53,HR,San Antonio,Active,4.71,5.67,62,2026-03-30,1965-03-30,user452@company.com,+1-555-6793,7,1,5698
+453,Emily,Williams,54,110853,11,Sales,New York,Inactive,1.27,2.1,265,2023-03-30,1972-03-30,user453@company.com,+1-555-4756,7,5,290
+454,John,Davis,34,107983,13,Engineering,San Antonio,Active,3.9,5.01,141,2019-03-30,1992-03-30,user454@company.com,+1-555-2027,11,1,8637
+455,Emily,Miller,43,54589,32,Engineering,Los Angeles,Active,4.31,5.75,263,2020-03-30,1983-03-30,user455@company.com,+1-555-2343,11,3,760
+456,Lisa,Smith,44,62832,42,HR,Philadelphia,Active,2.07,5.71,279,2023-03-30,1982-03-30,user456@company.com,+1-555-7851,1,9,555
+457,Anna,Rodriguez,55,117986,11,Finance,San Diego,Inactive,5.43,4.61,18,2017-03-30,1971-03-30,user457@company.com,+1-555-2903,19,7,932
+458,Sarah,Jones,38,98341,22,Marketing,New York,Inactive,4.06,1.73,329,2023-03-30,1988-03-30,user458@company.com,+1-555-4948,3,1,1056
+459,Chris,Johnson,23,47782,20,Sales,Philadelphia,Active,5.6,3.62,201,2024-03-30,2003-03-30,user459@company.com,+1-555-4195,2,4,7171
+460,Emily,Jones,61,82965,20,Operations,San Antonio,Active,4.87,5.25,166,2023-03-30,1965-03-30,user460@company.com,+1-555-1895,15,3,4817
+461,Lisa,Miller,34,84685,4,Engineering,Houston,Active,5.79,5.37,14,2017-03-30,1992-03-30,user461@company.com,+1-555-0121,14,6,1548
+462,Emily,Jones,40,94300,4,Engineering,Houston,Active,2.25,1.95,62,2024-03-30,1986-03-30,user462@company.com,+1-555-9335,5,3,4739
+463,Sarah,Brown,26,62703,9,Finance,San Diego,Active,4.92,4.35,334,2019-03-30,2000-03-30,user463@company.com,+1-555-9880,17,1,6608
+464,Sarah,Martinez,55,53520,9,Finance,San Diego,Active,5.34,2.08,65,2019-03-30,1971-03-30,user464@company.com,+1-555-8263,8,1,7598
+465,Anna,Jones,27,100581,10,Operations,Chicago,On Leave,4.83,4.72,164,2026-03-30,1999-03-30,user465@company.com,+1-555-1844,0,4,1609
+466,Lisa,Jones,37,107203,5,HR,Los Angeles,Active,3.29,2.32,42,2020-03-30,1989-03-30,user466@company.com,+1-555-7733,10,2,9957
+467,Lisa,Brown,56,61810,14,HR,Houston,Inactive,4.06,5.97,254,2018-03-30,1970-03-30,user467@company.com,+1-555-9613,8,4,9743
+468,Jane,Davis,30,104203,5,Finance,Los Angeles,Inactive,3.61,5.59,284,2026-03-30,1996-03-30,user468@company.com,+1-555-4926,5,1,1929
+469,Mike,Smith,51,80085,12,Engineering,Houston,Active,1.43,1.64,347,2024-03-30,1975-03-30,user469@company.com,+1-555-8994,2,0,2906
+470,Tom,Rodriguez,35,100839,26,Marketing,Los Angeles,On Leave,4.7,5.83,329,2026-03-30,1991-03-30,user470@company.com,+1-555-4137,2,7,7118
+471,John,Brown,51,94594,22,Finance,Houston,Inactive,2.36,2.58,5,2024-03-30,1975-03-30,user471@company.com,+1-555-0056,15,0,9374
+472,Lisa,Smith,57,85878,30,Sales,San Diego,On Leave,5.74,1.67,113,2017-03-30,1969-03-30,user472@company.com,+1-555-9022,15,7,9925
+473,David,Brown,25,109864,0,Engineering,San Antonio,Active,4.65,2.38,128,2021-03-30,2001-03-30,user473@company.com,+1-555-1291,16,5,3327
+474,Sarah,Jones,51,115756,30,Engineering,San Antonio,Inactive,1.94,5.36,160,2024-03-30,1975-03-30,user474@company.com,+1-555-4025,0,5,8331
+475,Jane,Martinez,46,64528,18,Finance,Phoenix,On Leave,2.19,5.53,167,2025-03-30,1980-03-30,user475@company.com,+1-555-1596,7,4,1620
+476,Emily,Williams,45,104013,35,Finance,Houston,Active,2.93,3.69,335,2021-03-30,1981-03-30,user476@company.com,+1-555-2862,18,2,7469
+477,David,Davis,60,51372,43,HR,Phoenix,Inactive,2.13,2.31,277,2021-03-30,1966-03-30,user477@company.com,+1-555-1196,4,8,5404
+478,Emily,Davis,54,54338,52,Sales,New York,Active,2.5,5.79,326,2021-03-30,1972-03-30,user478@company.com,+1-555-2594,1,4,8701
+479,Lisa,Rodriguez,30,50735,23,HR,New York,On Leave,3.24,5.5,257,2026-03-30,1996-03-30,user479@company.com,+1-555-4155,19,9,6655
+480,John,Brown,33,84358,17,Operations,San Antonio,Active,3.13,4.34,4,2020-03-30,1993-03-30,user480@company.com,+1-555-5237,8,0,2760
+481,Tom,Smith,41,97229,13,Engineering,Los Angeles,Active,5.14,3.64,18,2020-03-30,1985-03-30,user481@company.com,+1-555-1863,14,2,93
+482,David,Martinez,54,114038,42,Marketing,San Antonio,Active,2.73,3.81,95,2021-03-30,1972-03-30,user482@company.com,+1-555-9552,14,1,1641
+483,Tom,Rodriguez,45,104469,30,Marketing,San Antonio,Active,1.41,2.74,351,2021-03-30,1981-03-30,user483@company.com,+1-555-0353,9,3,363
+484,Tom,Smith,53,97407,16,Finance,Houston,Active,5.07,2.73,229,2026-03-30,1973-03-30,user484@company.com,+1-555-9503,12,2,4885
+485,Lisa,Williams,38,94071,14,Engineering,San Antonio,Active,3.12,4.67,108,2023-03-30,1988-03-30,user485@company.com,+1-555-2822,3,4,7678
+486,Sarah,Brown,22,50950,19,Operations,Chicago,Active,4.52,3.71,58,2017-03-30,2004-03-30,user486@company.com,+1-555-2409,1,7,9002
+487,David,Brown,29,54816,28,Engineering,Chicago,Active,5.97,4.26,178,2024-03-30,1997-03-30,user487@company.com,+1-555-7989,19,1,7768
+488,Tom,Williams,57,116472,38,Engineering,Phoenix,On Leave,4.73,3.74,281,2017-03-30,1969-03-30,user488@company.com,+1-555-7609,12,2,633
+489,Lisa,Davis,28,57072,22,Marketing,Philadelphia,Active,2.65,2.6,164,2018-03-30,1998-03-30,user489@company.com,+1-555-3249,12,5,3095
+490,Emily,Smith,48,100257,14,Marketing,Phoenix,Active,2.18,5,8,2022-03-30,1978-03-30,user490@company.com,+1-555-8050,18,2,754
+491,Lisa,Miller,25,88891,15,Engineering,San Diego,Inactive,1.64,5.57,31,2019-03-30,2001-03-30,user491@company.com,+1-555-9712,10,8,4060
+492,Anna,Davis,22,66004,17,Engineering,Houston,Inactive,2.78,2.66,222,2024-03-30,2004-03-30,user492@company.com,+1-555-2961,9,9,3253
+493,Tom,Brown,49,101978,6,HR,New York,Active,5.77,5.38,143,2026-03-30,1977-03-30,user493@company.com,+1-555-7823,9,0,4974
+494,Tom,Davis,29,112126,23,Marketing,Phoenix,Inactive,3.14,4.35,30,2018-03-30,1997-03-30,user494@company.com,+1-555-7734,9,4,3740
+495,Jane,Smith,57,100588,39,Operations,Chicago,On Leave,4.56,1.72,51,2018-03-30,1969-03-30,user495@company.com,+1-555-6904,10,7,6524
+496,Emily,Jones,25,115893,22,Engineering,Houston,Active,5.35,5.33,34,2022-03-30,2001-03-30,user496@company.com,+1-555-1307,2,1,3886
+497,Lisa,Brown,25,66938,24,HR,Los Angeles,Inactive,1.62,3.19,130,2024-03-30,2001-03-30,user497@company.com,+1-555-8201,16,2,263
+498,David,Williams,50,91824,12,Operations,Chicago,Active,4.64,2.18,193,2019-03-30,1976-03-30,user498@company.com,+1-555-1165,12,6,8124
+499,Emily,Martinez,39,81948,1,Operations,Phoenix,Inactive,1.59,2.81,340,2025-03-30,1987-03-30,user499@company.com,+1-555-2718,13,2,918
+500,Emily,Davis,41,94106,28,Engineering,San Antonio,Active,2.95,2.45,227,2018-03-30,1985-03-30,user500@company.com,+1-555-4658,6,9,2659

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keyboard Test</title>
+  <style>
+    body {
+      background: #1e293b;
+      color: white;
+      font-family: sans-serif;
+      padding: 40px;
+    }
+    input {
+      width: 300px;
+      padding: 12px;
+      font-size: 16px;
+      background: #334155;
+      border: 1px solid #475569;
+      color: white;
+      border-radius: 8px;
+    }
+    button {
+      padding: 12px 24px;
+      margin: 20px 0;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #log {
+      margin-top: 20px;
+      padding: 10px;
+      background: #0f172a;
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 12px;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Keyboard Input Test</h1>
+  <p>Click inside the input and try typing:</p>
+  <input type="text" id="testInput" placeholder="Type here..." autofocus>
+  <br>
+  <button onclick="clearLog()">Clear Log</button>
+  
+  <div id="log"></div>
+  
+  <script>
+    const log = document.getElementById('log');
+    const input = document.getElementById('testInput');
+    
+    function addLog(msg) {
+      log.innerHTML += '<div>' + new Date().toISOString() + ': ' + msg + '</div>';
+      log.scrollTop = log.scrollHeight;
+    }
+    
+    function clearLog() {
+      log.innerHTML = '';
+    }
+    
+    input.addEventListener('focus', () => addLog('INPUT: focus event'));
+    input.addEventListener('blur', () => addLog('INPUT: blur event'));
+    input.addEventListener('input', (e) => addLog('INPUT: input event - value="' + e.target.value + '"'));
+    input.addEventListener('keydown', (e) => addLog('INPUT: keydown - key=' + e.key + ', code=' + e.code));
+    input.addEventListener('keyup', (e) => addLog('INPUT: keyup - key=' + e.key));
+    
+    document.addEventListener('keydown', (e) => addLog('DOCUMENT: keydown - key=' + e.key + ', target=' + e.target.tagName));
+    document.addEventListener('click', () => addLog('DOCUMENT: click'));
+    
+    addLog('Page loaded');
+    addLog('Document has ' + document.querySelectorAll('input').length + ' input(s)');
+    
+    // Check focus state
+    setInterval(() => {
+      const focused = document.activeElement;
+      addLog('Active element: ' + (focused ? focused.tagName + '#' + focused.id : 'none'));
+    }, 1000);
+  </script>
+</body>
+</html>
